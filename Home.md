@@ -7,4 +7,10 @@ This Reposite is using the foldl and iter function which can be found on [wikipe
 ***
 # Matrix library wiki
 ### Adding and subtracting matrices
-You can add and subtract matrices with ``` add [[1.0, 2.0]] [[3.0, 4.0]]; (* [[4.0, 6.0]] *) ```
+You can add and subtract matrices with 
+```SML
+add [[1.0, 2.0]] [[3.0, 4.0]]; (* >> [[4.0, 6.0]] *) 
+sub [[1.0, 2.0]] [[3.0, 4.0]]; (* >> [[~2.0, ~2.0]] *)
+```
+
+
