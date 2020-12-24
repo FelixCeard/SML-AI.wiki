@@ -1,13 +1,13 @@
 # This is the 'SML AI' Wiki
 This wiki summarizes and shows which functions are available.
 * [Matrix library](#matrix)
-  * [Addition and subtracion](https://github.com/FelixCeard/SML-AI/wiki/Home/_edit#adding-and-subtracting-matrices)
-  * [Multiplication](https://github.com/FelixCeard/SML-AI/wiki/Home/_edit#multiplying-matrices)
-  * [Dividing](https://github.com/FelixCeard/SML-AI/wiki/Home/_edit#dividing-matrices)
+  * [Addition and subtracion](https://github.com/FelixCeard/SML-AI/wiki/#adding-and-subtracting-matrices)
+  * [Multiplication](https://github.com/FelixCeard/SML-AI/wiki/#multiplying-matrices)
+  * [Dividing](https://github.com/FelixCeard/SML-AI/wiki/dividing-matrices)
 * [AI library](#ai)
-  * [Prediction](https://github.com/FelixCeard/SML-AI/wiki/Home/_edit#predict)
-  * [Backpropagation](https://github.com/FelixCeard/SML-AI/wiki/Home/_edit#single-backpropagation-step)
-  * [Hyperparameter](https://github.com/FelixCeard/SML-AI/wiki/Home/_edit#hyperparameter)
+  * [Prediction](https://github.com/FelixCeard/SML-AI/wiki/#predict)
+  * [Backpropagation](https://github.com/FelixCeard/SML-AI/wiki/single-backpropagation-step)
+  * [Hyperparameter](https://github.com/FelixCeard/SML-AI/wiki/#hyperparameter)
 
 This Reposite is using the foldl and iter function which can be found on [wikipedia](https://de.wikipedia.org/wiki/Standard_ML#Die_Faltungsprozedur_foldl_f%C3%BCr_Listen)
 ***
