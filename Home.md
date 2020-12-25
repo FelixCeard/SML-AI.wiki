@@ -1,17 +1,24 @@
 # This is the 'SML AI' Wiki
 This wiki summarizes and shows which functions are available.
+* [General](#general)
 * [Matrix library](#matrix)
   * [Addition and subtracion](#adding-and-subtracting-matrices)
   * [Multiplication](#multiplying-matrices)
   * [Dividing](#dividing-matrices)
-* [AI library](#ai)
+* [AI library](#ai-library)
   * [Create a model](#create-a-model)
   * [Prediction](#predict)
   * [Backpropagation](#single-backpropagation-step)
   * [Hyperparameter](#hyperparameter)
 
 This Reposite is using the foldl and iter function which can be found on [wikipedia](https://de.wikipedia.org/wiki/Standard_ML#Die_Faltungsprozedur_foldl_f%C3%BCr_Listen)
-***
+# General
+### Important!
+This library currently uses only accepts **matrices with real numbers**, using int raises some errors. 
+
+To convert a matrix of ints to a matrix of reals, use the function ```to_real <int matrix>```, which converts your int matrix into a matrix of reals.
+
+#
 # Matrix library wiki
 ### Adding and subtracting matrices
 You can add and subtract matrices with 
