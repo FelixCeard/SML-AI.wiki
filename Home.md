@@ -3,11 +3,12 @@ This wiki summarizes and shows which functions are available.
 * [Matrix library](#matrix)
   * [Addition and subtracion](#adding-and-subtracting-matrices)
   * [Multiplication](#multiplying-matrices)
-  * [Dividing](https://github.com/FelixCeard/SML-AI/wiki/dividing-matrices)
+  * [Dividing](#dividing-matrices)
 * [AI library](#ai)
-  * [Prediction](https://github.com/FelixCeard/SML-AI/wiki/#predict)
-  * [Backpropagation](https://github.com/FelixCeard/SML-AI/wiki/single-backpropagation-step)
-  * [Hyperparameter](https://github.com/FelixCeard/SML-AI/wiki/#hyperparameter)
+  * [Create a model](#create-a-model)
+  * [Prediction](#predict)
+  * [Backpropagation](#single-backpropagation-step)
+  * [Hyperparameter](#hyperparameter)
 
 This Reposite is using the foldl and iter function which can be found on [wikipedia](https://de.wikipedia.org/wiki/Standard_ML#Die_Faltungsprozedur_foldl_f%C3%BCr_Listen)
 ***
@@ -54,32 +55,44 @@ outer X Y
 outer [1.0,2.0,3.0] [3.0,2.0,1.0]; (* >> [[3.0,2.0,1.0],[6.0,4.0,2.0],[9.0,6.0,3.0]] *)
 ```
 # AI library
-### predict
+## Create a model
+You can create a model with any shape that you want with the function ```create_model```. Example:
 ``` SML
-predict X W1 W2 B1 B2
-predict train_set_input Weight_hidden Weight_out Bias_hidden Bias_out (* >> f(x) *)
+create_model [shape]
+create_model [3,4,5,2] (* >> {weights:..., biases:...} *)
 ```
-# Backpropagation
+The model consist of a record with a list of weights and a list of biases. For accessing to the weights/biases simply write ```#weights <model>```.
+## predict
+``` SML
+predict X model
+predict train_set_input model (* >> f(x) *)
+```
+## Backpropagation
 ### Single backpropagation step
 ``` SML
-backpropagation X Y W1 W2 B1 B2
-backpropagation X Y W1 W2 B1 B2 (* >> ( (new_weight_hidden, new_weight_out), (new_bias_hidden, new_bias_out) ) *)
+backpropagation X Y model
+backpropagation X Y model (* >> ( (new_weight_hidden, new_weight_out), (new_bias_hidden, new_bias_out) ) *)
 ```
 ### Backpropagation with iterations
 ``` SML
-backprop X Y W_hidden W_out B_hid B_out
-backprop X Y W_hidden W_out B_hid B_out (* >> ( (new_weight_hidden, new_weight_out), (new_bias_hidden, new_bias_out) ) *)
+backprop X Y model
+backprop X Y model (* >> ( (new_weight_hidden, new_weight_out), (new_bias_hidden, new_bias_out) ) *)
 ```
-# Hyperparameter
+## Hyperparameter
 This is a list of all the hyperparameter with their default values.
 To edit any of these hyperparameter, just write:
 ``` SML
 interations := <new value>;
 ```
+To access the value of a hyperparameter, just write:
+``` SML
+val content = !interations
+```
 | Hyperparameter | default value | Description |
 | -------------- | ------------- | ----------- |
 | interations    | 10            | The number of interations for each epoch |
 | lr             | 0.01          | The learning rate of the model |
+| error_history | [~1.0] | The error for eache interation saved in a list for analysis purpuses |
 | decimal_places | 4             | The number of decimal places for a generated random number |
 | seed           | 2534          | The seed of the random number generator |
 | generator_b    | 424           | A value for the random number generator |
