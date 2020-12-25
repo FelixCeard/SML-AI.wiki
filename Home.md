@@ -1,8 +1,8 @@
 # This is the 'SML AI' Wiki
 This wiki summarizes and shows which functions are available.
 * [Matrix library](#matrix)
-  * [Addition and subtracion](https://github.com/FelixCeard/SML-AI/wiki/#adding-and-subtracting-matrices)
-  * [Multiplication](https://github.com/FelixCeard/SML-AI/wiki/#multiplying-matrices)
+  * [Addition and subtracion](#adding-and-subtracting-matrices)
+  * [Multiplication](#multiplying-matrices)
   * [Dividing](https://github.com/FelixCeard/SML-AI/wiki/dividing-matrices)
 * [AI library](#ai)
   * [Prediction](https://github.com/FelixCeard/SML-AI/wiki/#predict)
