@@ -82,6 +82,7 @@ backpropagation X Y model (* >> ( (new_weight_hidden, new_weight_out), (new_bias
 ```
 ### Backpropagation with iterations
 ``` SML
+interations := <new value>;
 backprop X Y model
 backprop X Y model (* >> ( (new_weight_hidden, new_weight_out), (new_bias_hidden, new_bias_out) ) *)
 ```
